@@ -6,9 +6,9 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 ## Versions
 
-| Version | Tag | Upstream commit |
-|---------|-----|-----------------|
-| v0.2.0 | [`v0.2.0`](https://github.com/chainguard-actions/suzuki-shunsuke-renovate-autoclose-action/tree/v0.2.0) | [`0f81ceb`](https://github.com/suzuki-shunsuke/renovate-autoclose-action/commit/0f81ceb672520732dfe090346b695071ccba1489) |
+| Version | Tag | Upstream commit | Hardening report |
+|---------|-----|-----------------|------------------|
+| v0.2.0 | [`v0.2.0`](https://github.com/chainguard-actions/suzuki-shunsuke-renovate-autoclose-action/tree/v0.2.0) | [`0f81ceb`](https://github.com/suzuki-shunsuke/renovate-autoclose-action/commit/0f81ceb672520732dfe090346b695071ccba1489) | [`HARDENING.md`](https://github.com/chainguard-actions/suzuki-shunsuke-renovate-autoclose-action/blob/v0.2.0/HARDENING.md) |
 
 ## Privacy
 
